@@ -5,3 +5,14 @@
 2026-05-22 02:40:54.371016 | AWS: False, Azure: True, Decision: USE_AZURE
 2026-05-22 02:41:08.834328 | AWS: False, Azure: False, Decision: NO_SERVER
 2026-05-22 02:41:23.218863 | AWS: False, Azure: False, Decision: NO_SERVER
+2026-11-28 19:46:19.960668 | AWS:False | Azure:False | CPU:18.1 | MEM:66.8 | RT:137 | Decision:NO_SERVER
+2026-11-28 19:46:55.942856 | AWS:False | Azure:False | CPU:6.0 | MEM:66.6 | RT:88 | Decision:NO_SERVER
+2026-11-28 19:47:32.224331 | AWS:False | Azure:False | CPU:5.9 | MEM:64.3 | RT:173 | Decision:NO_SERVER
+2026-11-28 19:48:08.329343 | AWS:False | Azure:False | CPU:3.8 | MEM:70.1 | RT:112 | Decision:NO_SERVER
+2026-11-28 19:48:44.444147 | AWS:False | Azure:False | CPU:8.3 | MEM:70.0 | RT:101 | Decision:NO_SERVER
+2026-11-28 19:49:17.291004 | AWS:True | Azure:False | CPU:5.5 | MEM:69.4 | RT:53 | Decision:USE_AWS
+2026-11-28 19:49:50.235649 | AWS:True | Azure:False | CPU:8.8 | MEM:69.4 | RT:190 | Decision:USE_AWS
+2026-11-28 19:50:23.115802 | AWS:True | Azure:False | CPU:19.4 | MEM:69.3 | RT:149 | Decision:USE_AWS
+2026-11-28 19:50:56.086370 | AWS:True | Azure:False | CPU:14.5 | MEM:69.3 | RT:141 | Decision:USE_AWS
+2026-11-28 19:51:28.908151 | AWS:True | Azure:False | CPU:9.2 | MEM:73.0 | RT:112 | Decision:USE_AWS
+2026-11-28 19:52:01.761246 | AWS:True | Azure:False | CPU:9.5 | MEM:70.6 | RT:138 | Decision:USE_AWS
